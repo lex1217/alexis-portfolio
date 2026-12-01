@@ -1130,3 +1130,55 @@ a:focus-visible {outline:3px solid #9C4339;outline-offset:4px}
   letter-spacing: -.035em;
   text-transform: none;
 }
+
+/* Direct paths into the two kinds of selected work. */
+.work-focus-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 55px;
+  padding: 15px 0;
+  border-top: 1px solid var(--text);
+  border-bottom: 1px solid var(--text);
+}
+.work-focus-label {
+  margin-right: auto;
+  color: var(--accent);
+  font-family: var(--font-detail);
+  font-size: .7rem;
+  font-weight: 500;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.work-focus-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1px solid var(--text);
+  color: var(--text);
+  font-family: var(--font-detail);
+  font-size: .7rem;
+  letter-spacing: .025em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background-color .2s ease, color .2s ease;
+}
+.work-focus-marketing { background: #f2c8bd; }
+.work-focus-systems { background: #d5e5e2; }
+.work-focus-link:hover,
+.work-focus-link:focus-visible {
+  background: var(--accent);
+  color: #f5f2ea;
+}
+#strategy .work-grid { margin-top: 0; border-top: 0; }
+#work-marketing, #work-systems { scroll-margin-top: 90px; }
+@media (max-width: 680px) {
+  .work-focus-nav { flex-direction: column; align-items: stretch; }
+  .work-focus-label { margin: 0 0 3px; }
+  .work-focus-link { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .work-focus-link { transition: none; }
+}
